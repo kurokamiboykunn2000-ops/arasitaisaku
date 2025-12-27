@@ -1,0 +1,990 @@
+{
+  "guilds": {
+    "1375704032982728724": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1441058754517930059": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1443923705225941054": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1444528242517082284": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1445326608708800545": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1450094707995709594": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1450319481690656862": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1451245756672508125": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1453254646276816898": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1453383174024466592": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1453576696195317851": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    },
+    "1453659148175806596": {
+      "anti_spam": {
+        "enabled": false,
+        "log_channel": null,
+        "action": "ban",
+        "detection": {
+          "spam": true,
+          "flood": true,
+          "mentions": true,
+          "caps": true,
+          "emoji": true,
+          "links": true,
+          "duplicates": true,
+          "raid": true,
+          "discord_invites": true,
+          "nsfw_content": true,
+          "mass_ping": true,
+          "fast_typing": true,
+          "unicode_spam": true,
+          "zalgo_text": true
+        },
+        "limits": {
+          "messages": 3,
+          "messages_time": 5,
+          "mentions": 3,
+          "caps_percent": 60,
+          "emojis": 7,
+          "links": 2,
+          "raid_joins": 5,
+          "raid_time": 30,
+          "duplicates": 2,
+          "unicode_chars": 50,
+          "zalgo_threshold": 10
+        },
+        "punishments": {
+          "first_offense": "mute",
+          "second_offense": "kick",
+          "third_offense": "ban",
+          "mute_duration": 600,
+          "auto_escalate": true
+        },
+        "whitelist": [],
+        "trusted_roles": [],
+        "auto_delete_messages": true,
+        "warn_reset_days": 0,
+        "global_ban_sync": true,
+        "advanced_detection": true,
+        "pattern_learning": true
+      },
+      "verification": {
+        "enabled": false,
+        "channel_id": null,
+        "role_id": null,
+        "message": "✅ ボタンを押して認証してください"
+      },
+      "role_panels": {},
+      "logging": {
+        "enabled": false,
+        "channel_id": null
+      },
+      "economy": {
+        "enabled": false,
+        "currency_name": "コイン",
+        "currency_emoji": "💰",
+        "base_reward": 10,
+        "long_message_bonus": 5,
+        "very_long_bonus": 15,
+        "super_long_bonus": 30,
+        "voice_reward_per_minute": 5,
+        "cooldown": 30,
+        "daily_reward": 1000,
+        "role_shop": {},
+        "multiplier_enabled": true,
+        "streak_bonus": 50,
+        "levelup_channel": null,
+        "auto_roles": {}
+      },
+      "join_tracker": []
+    }
+  },
+  "global_bans": {},
+  "users": {
+    "1452208490658402387": {
+      "1451245756672508125": {
+        "warnings": 0,
+        "last_warning": null,
+        "total_violations": 0,
+        "violation_history": [],
+        "first_violation": null,
+        "is_suspicious": false,
+        "trust_score": 100,
+        "message_hash_history": [],
+        "typing_speed_history": [],
+        "last_ban_attempt": null,
+        "balance": 0,
+        "total_messages": 0,
+        "last_message": null,
+        "level": 1,
+        "xp": 0,
+        "daily_last_claimed": null,
+        "login_streak": 0,
+        "last_login": null,
+        "voice_time": 0,
+        "total_earned": 0,
+        "total_spent": 0,
+        "achievements": [],
+        "message_history": [
+          {
+            "content": "うーん",
+            "timestamp": "2025-12-27T11:05:35.371752",
+            "channel": "ジンジャーケパット交換（できれば分解）してください"
+          }
+        ],
+        "auto_roles_claimed": []
+      }
+    }
+  },
+  "suspicious_patterns": {}
+}
